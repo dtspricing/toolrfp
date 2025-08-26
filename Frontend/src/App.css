@@ -1,0 +1,107 @@
+/* General style */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('./assets/background_clean.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  color: #000000;
+}
+
+/* Main App wrapper */
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+/* Logo */
+.logo {
+  width: 200px;
+  margin: 20px auto;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.header h1 {
+  font-size: 36px;
+  margin: 0;
+  font-weight: 700;
+  color: #222;
+}
+
+.header p {
+  font-size: 18px;
+  color: #333;
+  margin-top: 10px;
+}
+
+/* Main container */
+.main-content {
+  background: #ffffffdd;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 480px;
+  width: 100%;
+  margin-top: 40px;
+}
+
+/* Section title */
+.main-content h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007fd9;
+  margin-bottom: 25px;
+}
+
+/* File input */
+input[type="file"] {
+  margin-bottom: 20px;
+  display: block;
+  font-size: 15px;
+}
+
+/* Checkbox container */
+.options-box {
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.options-box label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+/* Submit button */
+button {
+  margin-top: 25px;
+  padding: 10px 24px;
+  font-size: 16px;
+  background-color: #00aaff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #0088cc;
+}
